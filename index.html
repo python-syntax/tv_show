@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Ben & Golden Show - Official TV Series Website</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="./" class="logo">
+                THE <span>BEN & GOLDEN</span> SHOW
+            </a>
+            <ul class="nav-menu">
+                <li><a href="./" class="nav-link active">Home</a></li>
+                <li><a href="episodes/" class="nav-link">Episodes</a></li>
+                <li><a href="characters/" class="nav-link">Characters</a></li>
+                <li><a href="gallery/" class="nav-link">Gallery</a></li>
+                <li><a href="about/" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="openTrailerModal('Official Season 2 Trailer')">Watch Trailer</button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" style="--hero-bg: url('images/hero-banner.svg');">
+        <div class="hero-overlay"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="badge-group">
+                    <span class="badge">TV-14</span>
+                    <span class="badge">Teen Comedy / Drama</span>
+                    <span class="badge">2 Seasons</span>
+                    <span class="badge badge-rating">★ 9.2 IMDb</span>
+                </div>
+                <h1 class="hero-title">THE <span>BEN & GOLDEN</span> SHOW</h1>
+                <p class="hero-tagline">Two average high schoolers. One hidden camera everywhere they go.</p>
+                <p class="hero-description">
+                    Follow Ben and Golden, two ordinary high school best friends navigating classes, crushes, cafeteria politics, and teenage drama—unaware that their everyday lives are being secretly broadcast to millions in a Truman-style phenomenon.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openTrailerModal('Official Season 2 Trailer')">▶ Play Latest Trailer</button>
+                    <a href="episodes/" class="btn btn-secondary">Explore Episodes</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Episodes Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <p class="section-subtitle">Must-Watch Highlights</p>
+                    <h2 class="section-title">Latest Episodes</h2>
+                </div>
+                <a href="episodes/" class="btn btn-secondary">View All Episodes →</a>
+            </div>
+
+            <div class="grid-3">
+                <!-- Episode 1 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="images/episodes/ep1.svg" alt="Junior Year Kickoff">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Season 1 Episode 1 Teaser')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>Season 1 • Ep 1</span>
+                            <span>28 MIN</span>
+                        </div>
+                        <h3 class="episode-title">Junior Year Kickoff</h3>
+                        <p class="episode-desc">Ben and Golden start their junior year attempting to claim the coveted corner table in the cafeteria, while strange studio lighting glitches start occurring around school.</p>
+                    </div>
+                </article>
+
+                <!-- Episode 2 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="images/episodes/ep2.svg" alt="Friday Night Lock-In">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Season 1 Episode 2 Teaser')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>Season 1 • Ep 2</span>
+                            <span>26 MIN</span>
+                        </div>
+                        <h3 class="episode-title">Friday Night Lock-In</h3>
+                        <p class="episode-desc">Golden tries to ask out his crush during the school charity lock-in, while Ben stumbles upon a hidden broadcast room behind the gym lockers.</p>
+                    </div>
+                </article>
+
+                <!-- Episode 3 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="images/episodes/ep3.svg" alt="Midterms & Matchmaking">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Season 1 Episode 3 Teaser')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>Season 1 • Ep 3</span>
+                            <span>30 MIN</span>
+                        </div>
+                        <h3 class="episode-title">Midterms & Matchmaking</h3>
+                        <p class="episode-desc">As midterm exams loom, Ben and Golden try playing matchmakers for their chemistry teacher, leading to chaotic misunderstandings across campus.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Characters Section -->
+    <section class="section" style="background: var(--bg-card);">
+        <div class="container">
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <p class="section-subtitle">Meet The Cast</p>
+                    <h2 class="section-title">Principal Characters</h2>
+                </div>
+                <a href="characters/" class="btn btn-secondary">Full Character Guide →</a>
+            </div>
+
+            <div class="grid-4">
+                <!-- Character 1 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="images/characters/char1.svg" alt="Ben">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Ben</h3>
+                        <p class="character-actor">Played by Ben Harrison</p>
+                        <p class="character-bio">The relatable, sarcastic junior trying to survive pop quizzes, teenage angst, and unexplainable camera glitches.</p>
+                    </div>
+                </div>
+
+                <!-- Character 2 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="images/characters/char2.svg" alt="Golden">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Golden</h3>
+                        <p class="character-actor">Played by Golden Knight</p>
+                        <p class="character-bio">Ben's energetic, scheme-obsessed best friend who constantly tries to get them popular at Oak Creek High.</p>
+                    </div>
+                </div>
+
+                <!-- Character 3 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="images/characters/char3.svg" alt="Chloe Miller">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Chloe Miller</h3>
+                        <p class="character-actor">Played by Chloe Zhao</p>
+                        <p class="character-bio">The sharp-witted AP student who suspects Oak Creek High isn't a real school at all.</p>
+                    </div>
+                </div>
+
+                <!-- Character 4 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="images/characters/char4.svg" alt="Principal Reed">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Principal Reed</h3>
+                        <p class="character-actor">Played by Sarah Jenkins</p>
+                        <p class="character-bio">The eccentric principal who seems to be reading off a teleprompter whenever she makes morning announcements.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fan Club / Newsletter Section -->
+    <section class="section">
+        <div class="container">
+            <div class="newsletter-card">
+                <h2 class="newsletter-title">Join The Ben & Golden Insiders</h2>
+                <p class="newsletter-desc">Subscribe to receive exclusive behind-the-scenes footage, episode breakdowns, cast interviews, and Season 3 updates straight to your inbox.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing to The Ben & Golden Show updates!');">
+                    <input type="email" class="newsletter-input" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="./" class="logo">THE <span>BEN & GOLDEN</span> SHOW</a>
+                    <p>The Ben & Golden Show is a registered trademark of Ben & Golden Productions Inc. All rights reserved.</p>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="./">Home</a></li>
+                        <li><a href="episodes/">Episodes</a></li>
+                        <li><a href="characters/">Characters</a></li>
+                        <li><a href="gallery/">Gallery</a></li>
+                        <li><a href="about/">About the Show</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Streaming Partners</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Stream on SciFi+</a></li>
+                        <li><a href="#">Watch on Global Max</a></li>
+                        <li><a href="#">4K Ultra HD Blu-Ray</a></li>
+                        <li><a href="#">Soundtrack on Spotify</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-heading">Social Media</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Twitter / X @BenAndGoldenShow</a></li>
+                        <li><a href="#">Instagram @BenAndGoldenSeries</a></li>
+                        <li><a href="#">YouTube / Trailer Channel</a></li>
+                        <li><a href="#">Discord Fan Community</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Ben & Golden Show. All rights reserved.</p>
+                <p>Privacy Policy | Terms of Service | Press Kit</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal / Lightbox -->
+    <div class="modal" id="mediaModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

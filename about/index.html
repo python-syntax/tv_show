@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About The Show - The Ben & Golden Show</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="../" class="logo">
+                THE <span>BEN & GOLDEN</span> SHOW
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../" class="nav-link">Home</a></li>
+                <li><a href="../episodes/" class="nav-link">Episodes</a></li>
+                <li><a href="../characters/" class="nav-link">Characters</a></li>
+                <li><a href="../gallery/" class="nav-link">Gallery</a></li>
+                <li><a href="../about/" class="nav-link active">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="openTrailerModal('Series Documentary Trailer')">Watch Docu-Series</button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="--banner-bg: url('../images/hero-banner.svg');">
+        <div class="container">
+            <h1 class="page-title">About The Show</h1>
+            <p class="page-subtitle">Synopsis, showrunners, awards, and the story behind the groundbreaking series.</p>
+        </div>
+    </section>
+
+    <!-- Show Synopsis & Details -->
+    <section class="section">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 3rem; align-items: center;">
+                <div>
+                    <p class="section-subtitle">The Premise</p>
+                    <h2 class="section-title" style="margin-bottom: 1.5rem;">High School Comedy Meets Truman Mystery</h2>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 1.05rem;">
+                        <strong>The Ben & Golden Show</strong> follows the daily lives of two average high school best friends navigating classes, cafeteria politics, crush dilemmas, and Friday night hangouts—reminiscent of classic 90s sit-coms like <em>Friends</em>.
+                    </p>
+                    <p style="color: var(--text-muted); margin-bottom: 1rem; font-size: 1.05rem;">
+                        However, beneath the witty banter and suburban high school antics lies a <em>Truman Show</em> twist: their entire town of Oak Creek is secretly a giant television soundstage, and hidden cameras broadcast Ben and Golden's lives live 24/7 to a global audience.
+                    </p>
+                    <p style="color: var(--text-muted); font-size: 1.05rem;">
+                        As the duo stumbles upon subtle production glitches and hidden microphones around campus, their ordinary high school experience evolves into a hilarious, heart-warming, and suspenseful mystery.
+                    </p>
+                </div>
+                <div>
+                    <img src="../images/poster-portrait.svg" alt="The Ben & Golden Show Poster" style="border-radius: 12px; border: 1px solid var(--border-color); width: 100%; max-width: 420px; margin: 0 auto;">
+                </div>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">9.2</div>
+                    <div class="stat-label">IMDb User Score</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">14</div>
+                    <div class="stat-label">Emmy Nominations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">24M+</div>
+                    <div class="stat-label">Global Viewers</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">2</div>
+                    <div class="stat-label">Seasons Produced</div>
+                </div>
+            </div>
+
+            <!-- Critics & Press Reviews -->
+            <div style="margin-top: 5rem;">
+                <div class="section-header" style="text-align: center; display: block; margin-bottom: 2.5rem;">
+                    <p class="section-subtitle">Critical Acclaim</p>
+                    <h2 class="section-title">What The Critics Say</h2>
+                </div>
+                <div class="grid-3">
+                    <div style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <p style="font-style: italic; color: var(--text-main); margin-bottom: 1rem;">"The perfect blend of laugh-out-loud teen comedy and mind-bending Truman-style mystery."</p>
+                        <p style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">— THE ENTERTAINMENT CHRONICLE</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <p style="font-style: italic; color: var(--text-main); margin-bottom: 1rem;">"Ben & Golden's onscreen chemistry feels like the modern-day Friends generation."</p>
+                        <p style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">— TV GUIDE & REVIEWS</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <p style="font-style: italic; color: var(--text-main); margin-bottom: 1rem;">"Sharp writing, hilarious high school antics, and a compelling overarching broadcast mystery."</p>
+                        <p style="color: var(--primary); font-weight: 700; font-size: 0.9rem;">— POP CULTURE QUARTERLY</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Creators & Credits -->
+            <div style="margin-top: 5rem;">
+                <div class="section-header">
+                    <div class="section-title-wrap">
+                        <p class="section-subtitle">Behind The Camera</p>
+                        <h2 class="section-title">Key Creative Team</h2>
+                    </div>
+                </div>
+                <div class="grid-3">
+                    <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <h3 style="font-family: var(--font-heading); color: #fff; font-size: 1.2rem; margin-bottom: 0.25rem;">Benjamin Golden</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem;">Creator & Head Showrunner</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Former writer for acclaimed sci-fi epics with 15+ years experience in narrative design.</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <h3 style="font-family: var(--font-heading); color: #fff; font-size: 1.2rem; margin-bottom: 0.25rem;">Marcus Miller</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem;">Director of Photography</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Pioneer in virtual camera tracking and anamorphic lighting techniques.</p>
+                    </div>
+                    <div style="background: var(--bg-card); padding: 1.75rem; border-radius: 8px; border: 1px solid var(--border-color);">
+                        <h3 style="font-family: var(--font-heading); color: #fff; font-size: 1.2rem; margin-bottom: 0.25rem;">KAIZEN</h3>
+                        <p style="color: var(--accent); font-size: 0.85rem; font-weight: 600; margin-bottom: 0.75rem;">Lead Composer</p>
+                        <p style="color: var(--text-muted); font-size: 0.9rem;">Electronic synthesizer specialist blending orchestral arrangements with dark ambient wave music.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Press Kit / Download Section -->
+    <section class="section" style="background: var(--bg-card);">
+        <div class="container" style="text-align: center;">
+            <p class="section-subtitle">Media & Press Enquiries</p>
+            <h2 class="section-title" style="margin-bottom: 1rem;">Download Press Kit</h2>
+            <p style="color: var(--text-muted); max-width: 600px; margin: 0 auto 2rem;">Access official high-res posters, brand guidelines, EPK (Electronic Press Kit), and contact information for press representatives.</p>
+            <button class="btn btn-primary" onclick="alert('Press Kit package download started (simulated ZIP file).')">Download Press Kit (.ZIP)</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Ben & Golden Show. All rights reserved.</p>
+                <p><a href="../">Return to Homepage</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal / Lightbox -->
+    <div class="modal" id="mediaModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

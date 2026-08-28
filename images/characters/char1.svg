@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="800" viewBox="0 0 600 800">
+  <rect width="100%" height="100%" fill="#131625"/>
+  <circle cx="300" cy="320" r="140" fill="#3b82f6" fill-opacity="0.2"/>
+  <!-- Character silhouette representation -->
+  <circle cx="300" cy="280" r="80" fill="#20263e"/>
+  <path d="M180 500 C180 380, 420 380, 420 500 L450 620 L150 620 Z" fill="#20263e"/>
+  <text x="300" y="650" font-family="-apple-system, Montserrat, sans-serif" font-weight="800" font-size="32" fill="#ffffff" text-anchor="middle">BEN</text>
+  <text x="300" y="690" font-family="-apple-system, Inter, sans-serif" font-weight="600" font-size="18" fill="#3b82f6" text-anchor="middle">CO-HOST / LEAD INVESTIGATOR</text>
+  <text x="300" y="760" font-family="monospace" font-size="14" fill="#64748b" text-anchor="middle">Character Photo Placeholder • 600 x 800 px</text>
+</svg>

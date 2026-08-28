@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cast & Characters - The Ben & Golden Show</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="../" class="logo">
+                THE <span>BEN & GOLDEN</span> SHOW
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../" class="nav-link">Home</a></li>
+                <li><a href="../episodes/" class="nav-link">Episodes</a></li>
+                <li><a href="../characters/" class="nav-link active">Characters</a></li>
+                <li><a href="../gallery/" class="nav-link">Gallery</a></li>
+                <li><a href="../about/" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="openTrailerModal('Cast Spotlight Video')">Cast Spotlight</button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="--banner-bg: url('../images/hero-banner.svg');">
+        <div class="container">
+            <h1 class="page-title">Characters & Cast</h1>
+            <p class="page-subtitle">Meet the students, teachers, and suspicious figures around Oak Creek High.</p>
+        </div>
+    </section>
+
+    <!-- Characters Section -->
+    <section class="section">
+        <div class="container">
+            <div class="grid-3">
+
+                <!-- Character 1 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char1.svg" alt="Ben">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Ben</h3>
+                        <p class="character-actor">Portrayed by Ben Harrison</p>
+                        <p class="character-bio">
+                            High School Junior. Sarcastic, quick-witted, and constantly trying to pass AP History while suspecting something is strange about the school's suspiciously perfect weather.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Grade:</strong> Junior Class<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 1
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 2 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char2.svg" alt="Golden">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Golden</h3>
+                        <p class="character-actor">Portrayed by Golden Knight</p>
+                        <p class="character-bio">
+                            High School Junior. Ben's energetic, charismatic best friend who always comes up with wild schemes to get them noticed in school, completely unaware of the broadcast cameras.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Grade:</strong> Junior Class<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 1
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 3 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char3.svg" alt="Chloe Miller">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Chloe Miller</h3>
+                        <p class="character-actor">Portrayed by Chloe Zhao</p>
+                        <p class="character-bio">
+                            The honor student and AV club president who helps Ben piece together the strange broadcast frequencies and hidden microphones around Oak Creek High.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Club:</strong> AV Club President<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 2
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 4 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char4.svg" alt="Principal Sarah Reed">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Principal Sarah Reed</h3>
+                        <p class="character-actor">Portrayed by Sarah Jenkins</p>
+                        <p class="character-bio">
+                            The eccentric principal who enforces strict hall pass rules and secretly reports back to the executive production team on Ben and Golden's daily antics.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Role:</strong> High School Principal / Executive Director<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 1
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 5 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char5.svg" alt="Leo Chen">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Leo Chen</h3>
+                        <p class="character-actor">Portrayed by David Chen</p>
+                        <p class="character-bio">
+                            The school news anchor who delivers over-the-top daily announcements and always happens to drop subtle product placements into casual conversations.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Role:</strong> Morning News Anchor<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 3
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Character 6 -->
+                <div class="character-card">
+                    <div class="character-img-wrap">
+                        <img src="../images/characters/char6.svg" alt="Coach Sam Hayes">
+                    </div>
+                    <div class="character-info">
+                        <h3 class="character-name">Coach Sam Hayes</h3>
+                        <p class="character-actor">Portrayed by Julian Hayes</p>
+                        <p class="character-bio">
+                            The enthusiastic gym teacher and track coach who forces Ben and Golden through ridiculous physical fitness tests while secretly wearing an earpiece.
+                        </p>
+                        <div style="margin-top: 1rem; padding-top: 0.75rem; border-top: 1px solid var(--border-color); font-size: 0.8rem; color: var(--primary);">
+                            <strong>Role:</strong> Gym Coach<br>
+                            <strong>First Appearance:</strong> Season 1, Episode 2
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Ben & Golden Show. All rights reserved.</p>
+                <p><a href="../">Return to Homepage</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal / Lightbox -->
+    <div class="modal" id="mediaModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

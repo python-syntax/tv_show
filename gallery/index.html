@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo & Video Gallery - The Ben & Golden Show</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="../" class="logo">
+                THE <span>BEN & GOLDEN</span> SHOW
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../" class="nav-link">Home</a></li>
+                <li><a href="../episodes/" class="nav-link">Episodes</a></li>
+                <li><a href="../characters/" class="nav-link">Characters</a></li>
+                <li><a href="../gallery/" class="nav-link active">Gallery</a></li>
+                <li><a href="../about/" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="openTrailerModal('Behind The Scenes Featurette')">Watch Featurette</button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="--banner-bg: url('../images/hero-banner.svg');">
+        <div class="container">
+            <h1 class="page-title">Media Gallery</h1>
+            <p class="page-subtitle">Official production stills, behind-the-scenes photography, key art, and concept drawings.</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section">
+        <div class="container">
+            
+            <!-- Filters -->
+            <div class="gallery-filters">
+                <button class="filter-btn active" data-filter="all">All Media</button>
+                <button class="filter-btn" data-filter="stills">Production Stills</button>
+                <button class="filter-btn" data-filter="bts">Behind The Scenes</button>
+                <button class="filter-btn" data-filter="art">Art & Posters</button>
+            </div>
+
+            <!-- Grid -->
+            <div class="gallery-grid">
+
+                <div class="gallery-item" data-category="stills" onclick="openImageModal('../images/gallery/still1.svg', 'Oak Creek High Cafeteria - Production Still')">
+                    <img src="../images/gallery/still1.svg" alt="Oak Creek High Cafeteria">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Oak Creek High Cafeteria (Production Still)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="stills" onclick="openImageModal('../images/gallery/still2.svg', 'AV Club Broadcast Room - Production Still')">
+                    <img src="../images/gallery/still2.svg" alt="AV Club Broadcast Room">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">AV Club Broadcast Room (Production Still)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bts" onclick="openImageModal('../images/gallery/still3.svg', 'Gymnasium Lock-In Shoot - Behind The Scenes')">
+                    <img src="../images/gallery/still3.svg" alt="Gymnasium Lock-In Shoot">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Gymnasium Lock-In Shoot (Behind The Scenes)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="stills" onclick="openImageModal('../images/gallery/still4.svg', 'Junior Prom Double-Date - Production Still')">
+                    <img src="../images/gallery/still4.svg" alt="Junior Prom Double-Date">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Junior Prom Double-Date (Production Still)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="bts" onclick="openImageModal('../images/gallery/still5.svg', 'Hidden Camera Rig Setup - Behind The Scenes')">
+                    <img src="../images/gallery/still5.svg" alt="Hidden Camera Rig Setup">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Hidden Camera Rig Setup (Behind The Scenes)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="art" onclick="openImageModal('../images/gallery/still6.svg', 'Oak Creek Soundstage Concept Art')">
+                    <img src="../images/gallery/still6.svg" alt="Oak Creek Soundstage Concept Art">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Oak Creek Soundstage (Concept Art)</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="art" onclick="openImageModal('../images/poster-portrait.svg', 'Season 2 Key Art Poster')">
+                    <img src="../images/poster-portrait.svg" alt="Season 2 Key Art Poster">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Season 2 Key Art Poster</span>
+                    </div>
+                </div>
+
+                <div class="gallery-item" data-category="art" onclick="openImageModal('../images/hero-banner.svg', 'Official Series Hero Artwork')">
+                    <img src="../images/hero-banner.svg" alt="Official Series Hero Artwork">
+                    <div class="gallery-caption">
+                        <span class="gallery-caption-text">Official Series Hero Artwork</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Ben & Golden Show. All rights reserved.</p>
+                <p><a href="../">Return to Homepage</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Image / Video Modal -->
+    <div class="modal" id="mediaModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>

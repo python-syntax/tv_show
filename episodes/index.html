@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episode Guide - The Ben & Golden Show</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="../" class="logo">
+                THE <span>BEN & GOLDEN</span> SHOW
+            </a>
+            <ul class="nav-menu">
+                <li><a href="../" class="nav-link">Home</a></li>
+                <li><a href="../episodes/" class="nav-link active">Episodes</a></li>
+                <li><a href="../characters/" class="nav-link">Characters</a></li>
+                <li><a href="../gallery/" class="nav-link">Gallery</a></li>
+                <li><a href="../about/" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="btn btn-primary" onclick="openTrailerModal('Season Guide Trailer')">Watch Trailer</button>
+                <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Banner -->
+    <section class="page-banner" style="--banner-bg: url('../images/hero-banner.svg');">
+        <div class="container">
+            <h1 class="page-title">Episode Guide</h1>
+            <p class="page-subtitle">Complete episode listings, synopses, and air dates for Seasons 1 & 2.</p>
+        </div>
+    </section>
+
+    <!-- Episodes Section -->
+    <section class="section">
+        <div class="container">
+            
+            <div class="section-header">
+                <div class="section-title-wrap">
+                    <p class="section-subtitle">Season 1 Archive</p>
+                    <h2 class="section-title">Season 1 Episodes</h2>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <!-- Episode 1 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep1.svg" alt="Junior Year Kickoff">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Episode 1: Junior Year Kickoff Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E1 • Oct 12, 2025</span>
+                            <span>28 MIN</span>
+                        </div>
+                        <h3 class="episode-title">1. Junior Year Kickoff</h3>
+                        <p class="episode-desc">Ben and Golden start their junior year attempting to claim the coveted corner table in the cafeteria, while strange studio lighting glitches start occurring around school.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by James Burrows • Written by Dan Harmon</p>
+                    </div>
+                </article>
+
+                <!-- Episode 2 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep2.svg" alt="Friday Night Lock-In">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Episode 2: Friday Night Lock-In Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E2 • Oct 19, 2025</span>
+                            <span>26 MIN</span>
+                        </div>
+                        <h3 class="episode-title">2. Friday Night Lock-In</h3>
+                        <p class="episode-desc">Golden tries to ask out his crush during the school charity lock-in, while Ben stumbles upon a hidden broadcast control room behind the gym lockers.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by Pam Fryman • Written by Marta Kauffman</p>
+                    </div>
+                </article>
+
+                <!-- Episode 3 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep3.svg" alt="Midterms & Matchmaking">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Episode 3: Midterms & Matchmaking Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E3 • Oct 26, 2025</span>
+                            <span>30 MIN</span>
+                        </div>
+                        <h3 class="episode-title">3. Midterms & Matchmaking</h3>
+                        <p class="episode-desc">As midterm exams loom, Ben and Golden try playing matchmakers for their chemistry teacher, leading to chaotic misunderstandings across campus.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by Ken Kwapis • Written by Greg Daniels</p>
+                    </div>
+                </article>
+
+                <!-- Episode 4 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep4.svg" alt="The AV Club Secret">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Episode 4: The AV Club Secret Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E4 • Nov 02, 2025</span>
+                            <span>27 MIN</span>
+                        </div>
+                        <h3 class="episode-title">4. The AV Club Secret</h3>
+                        <p class="episode-desc">Ben joins the school AV club to investigate suspicious microphone feeds, while Golden gets mistakenly entered into the homecoming court competition.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by Michael Schur • Written by David Crane</p>
+                    </div>
+                </article>
+
+                <!-- Episode 5 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep5.svg" alt="Prom Night Panic">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Episode 5: Prom Night Panic Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E5 • Nov 09, 2025</span>
+                            <span>29 MIN</span>
+                        </div>
+                        <h3 class="episode-title">5. Prom Night Panic</h3>
+                        <p class="episode-desc">Double-booking dates leads to total chaos at the junior prom, forcing Ben and Golden to pull off a ridiculous series of costume swaps.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by Gail Mancuso • Written by Mindy Kaling</p>
+                    </div>
+                </article>
+
+                <!-- Episode 6 -->
+                <article class="episode-card">
+                    <div class="episode-img-wrap">
+                        <img src="../images/episodes/ep6.svg" alt="Behind the Curtain">
+                        <div class="episode-play-btn" onclick="openTrailerModal('Season 1 Finale Preview')">
+                            <div class="play-icon">▶</div>
+                        </div>
+                    </div>
+                    <div class="episode-info">
+                        <div class="episode-meta">
+                            <span>S1 : E6 • Nov 16, 2025</span>
+                            <span>35 MIN</span>
+                        </div>
+                        <h3 class="episode-title">6. Behind the Curtain</h3>
+                        <p class="episode-desc">Season Finale: After picking up an eerie radio frequency on their walkie-talkies, Ben and Golden discover that their entire town might be an elaborate soundstage.</p>
+                        <p style="margin-top: 1rem; font-size: 0.8rem; color: var(--primary);">Directed by Peter Weir • Written by Andrew Niccol</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 The Ben & Golden Show. All rights reserved.</p>
+                <p><a href="../">Return to Homepage</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Video Modal / Lightbox -->
+    <div class="modal" id="mediaModal">
+        <div class="modal-content">
+            <button class="modal-close" onclick="closeModal()">&times;</button>
+            <div class="modal-body"></div>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+</body>
+</html>
